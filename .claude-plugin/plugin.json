@@ -17,5 +17,6 @@
     "roaming",
     "smartphone-compatibility",
     "mcp"
-  ]
+  ],
+  "mcpServers": "./.mcp.json"
 }

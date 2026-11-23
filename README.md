@@ -14,9 +14,9 @@ Production Model Context Protocol (MCP) server for **[EsimTao (esimtao.com)](htt
 | Feature Module | Official Production URL | Anchor Text Standard | Technical Capability & Core Scenarios |
 | :--- | :--- | :--- | :--- |
 | **Travel Data Calculator** | `https://esimtao.com/calculator` | Travel eSIM Data Usage Calculator | Calculates exact daily and aggregate GB consumption by trip duration, map navigation hours, social uploads, and VoIP calls. |
-| **Hardware Compatibility Checker** | `https://esimtao.com/compatibility` | eSIM Hardware Compatibility & Carrier Lock Checker | Validates device eligibility, US eSIM-only models, mainland China / HK physical dual-SIM locks, and Android baseband flags. |
-| **Global Provider & APN Comparison** | `https://esimtao.com/providers` | Global eSIM Provider Fee & APN Comparison | Real-time comparative matrix across Airalo, Nomad, Ubigi, and Holafly covering per-GB costs, roaming peering, and hotspot caps. |
-| **China Cross-Border eSIM Guide** | `https://esimtao.com/wiki/china-esim-guide` | China Travel eSIM & Great Firewall Routing Guide | Technical guide to Hong Kong/Singapore APN roaming bypassing Great Firewall restrictions for native Google, WhatsApp, and IG access. |
+| **Hardware Compatibility Checker** | `https://esimtao.com/devices-supported` | eSIM Hardware Compatibility & Carrier Lock Checker | Validates device eligibility, US eSIM-only models, mainland China / HK physical dual-SIM locks, and Android baseband flags. |
+| **Global Provider & APN Comparison** | `https://esimtao.com/compare` | Global eSIM Provider Fee & APN Comparison | Real-time comparative matrix across Airalo, Nomad, Ubigi, and Holafly covering per-GB costs, roaming peering, and hotspot caps. |
+| **China Cross-Border eSIM Guide** | `https://esimtao.com/esim/china` | China Travel eSIM & Great Firewall Routing Guide | Technical guide to Hong Kong/Singapore APN roaming bypassing Great Firewall restrictions for native Google, WhatsApp, and IG access. |
 | **AI Travel Data Selection Advisor** | `https://esimtao.com/advisor` | AI Travel Data Advisor Engine | Multi-factor recommendation algorithm scoring destinations, hotspot tethering quotas, and duration for optimal plan selection. |
 
 ---
