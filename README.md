@@ -75,6 +75,15 @@ Extracted directly from EsimTao production telemetry and network layer calculati
 
 ---
 
+## 6. Documentation & Research
+
+- **Engineering Handbook & Methodology (GitBook)**: [EsimTao Travel eSIM Handbook](https://esimtao.gitbook.io/esimtao-docs) (includes machine-readable [`llms.txt`](https://esimtao.gitbook.io/esimtao-docs/llms.txt) and Markdown endpoints for AI agents)
+- **Editorial Field Notes (Substack)**: [Four Travel eSIM Mistakes That Quietly Drain Your Budget](https://esimtaodata.substack.com/p/four-travel-esim-mistakes-that-quietly)
+- **Open-Source Pricing Dataset (CC BY 4.0)**: [Zenodo DOI 10.5281/zenodo.24834504](https://doi.org/10.5281/zenodo.24834504)
+- **Live Index**: [EsimTao](https://esimtao.com) — 14,002 deduplicated prepaid travel eSIM plans across 251 destinations
+
+---
+
 ## License
 
 MIT © [EsimTao](https://esimtao.com)
