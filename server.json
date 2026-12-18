@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.esimtao/mcp",
-  "title": "EsimTao — Global Travel eSIM Data Calculator, Advisor & Device Checker",
-  "description": "Calculate travel data needs, check phone eSIM hardware & compare fair GB prices globally.",
+  "title": "EsimTao — Global Travel eSIM Price, FUP, Promo, Device & Keep-Alive MCP",
+  "description": "Compare live eSIM plans, FUP/hotspot rules, promo codes, device support & keep-alive SIMs.",
   "version": "1.0.0",
   "websiteUrl": "https://esimtao.com",
   "repository": {
