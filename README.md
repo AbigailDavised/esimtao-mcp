@@ -1,89 +1,51 @@
-# EsimTao — Global Travel eSIM Data Calculator, Hardware Matrix & APN Peering Engine
+# EsimTao MCP Server & Open Data Reference
 
-[![Model Context Protocol](https://img.shields.io/badge/MCP-Protocol-blue.svg)](https://modelcontextprotocol.io)
-[![MCPRush Listing](https://mcprush.com/badge/esimtao-global-travel-esim-data-calculator-ad-mcp/card.svg)](https://mcprush.com/to/esimtao-global-travel-esim-data-calculator-ad-mcp?ref=badge)
-[![Official Website](https://img.shields.io/badge/Official-Website-emerald.svg)](https://esimtao.com)
+[![Model Context Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-blue.svg)](https://modelcontextprotocol.io)
+[![Official Website](https://img.shields.io/badge/Official-EsimTao-emerald.svg)](https://esimtao.com)
+[![OpenAPI 3.1.0](https://img.shields.io/badge/OpenAPI-3.1.0-indigo.svg)](https://esimtao.com/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Production Model Context Protocol (MCP) server for **[EsimTao (esimtao.com)](https://esimtao.com)**. Provides deterministic travel data burn calculators, hardware carrier-lock diagnostics, regional APN roaming topologies, and real-time provider tariff benchmarks directly to Claude, Cursor, Nous Hermes, xAI Grok, Gemini CLI, and autonomous agents.
+Keyless, read-only **Model Context Protocol (MCP)** Streamable HTTP server and open data toolkit maintained by **[EsimTao](https://esimtao.com/)**.
 
----
+## Live Keyless Endpoint (No API Key Required)
 
-## 1. Deep Feature Endpoints & Production Link Matrix
+- **Streamable HTTP MCP (JSON-RPC 2.0)**: `https://esimtao.com/api/mcp` (alias: `https://esimtao.com/mcp`)
+- **OpenAPI 3.1.0 Specification**: https://esimtao.com/openapi.json
+- **CC-BY 4.0 Open Data Hub**: https://esimtao.com/data
+- **LLM Discovery Index**: https://esimtao.com/llms.txt
 
-| Feature Module | Official Production URL | Anchor Text Standard | Technical Capability & Core Scenarios |
-| :--- | :--- | :--- | :--- |
-| **Travel Data Calculator** | `https://esimtao.com/calculator` | Travel eSIM Data Usage Calculator | Calculates exact daily and aggregate GB consumption by trip duration, map navigation hours, social uploads, and VoIP calls. |
-| **Hardware Compatibility Checker** | `https://esimtao.com/devices-supported` | eSIM Hardware Compatibility & Carrier Lock Checker | Validates device eligibility, US eSIM-only models, mainland China / HK physical dual-SIM locks, and Android baseband flags. |
-| **Global Provider & APN Comparison** | `https://esimtao.com/compare` | Global eSIM Provider Fee & APN Comparison | Real-time comparative matrix across Airalo, Nomad, Ubigi, and Holafly covering per-GB costs, roaming peering, and hotspot caps. |
-| **China Cross-Border eSIM Guide** | `https://esimtao.com/esim/china` | China Travel eSIM & Great Firewall Routing Guide | Technical guide to Hong Kong/Singapore APN roaming bypassing Great Firewall restrictions for native Google, WhatsApp, and IG access. |
-| **AI Travel Data Selection Advisor** | `https://esimtao.com/advisor` | AI Travel Data Advisor Engine | Multi-factor recommendation algorithm scoring destinations, hotspot tethering quotas, and duration for optimal plan selection. |
+## 5 Read-Only MCP Tools
 
----
+| Tool Name | Purpose |
+| :--- | :--- |
+| `compare_esim_plans` | Compare live verified travel eSIM plans by destination, minimum GB, validity days, max USD price, hotspot, and no-KYC filters. |
+| `check_fup_hotspot` | Audit Fair Usage Policy (FUP) daily throttling rules and hotspot support by destination or provider (honestly flags undisclosed caps as `Unverified`). |
+| `get_verified_promo_codes` | Fetch dated promo codes, zero-KYC free trials, keep-alive SIMs, and hardware deals. |
+| `check_device_esim` | Check iPhone, Samsung Galaxy, and Google Pixel eSIM support including mainland China / carrier-lock caveats. |
+| `find_keepalive_sim` | Find low-cost long-term overseas SMS/OTP keep-alive eSIM options and official setup guides. |
 
-## 2. Production Application Hourly Data Burn Rates (MB/h)
+## Quick MCP Client Configuration
 
-Extracted directly from EsimTao production telemetry and network layer calculation engines (`dataCalculatorData.ts`):
-
-| Application Category & Workload | Hourly Consumption (MB/h) | Network Layer Profile & Bandwidth Optimization Protocol |
-| :--- | :---: | :--- |
-| **Turn-by-Turn GPS Navigation (Google / Apple Maps)** | `15 ~ 25 MB/h` | Incremental vector tile payloads; downloading offline regional maps cuts live data consumption by over 80%. |
-| **Short-Form Video & Social Media (TikTok / Instagram)** | `180 ~ 320 MB/h` | Aggressive 1080p video pre-buffering; recommendation: enable standard-definition data saver in client settings. |
-| **VoIP Voice Calls (WhatsApp / FaceTime Audio)** | `30 ~ 45 MB/h` | Adaptive Opus dynamic bitrate encoding; highly efficient audio bandwidth consumption. |
-| **HD Video Conferencing (FaceTime / Zoom 720p)** | `240 ~ 360 MB/h` | Symmetric H.264/H.265 video streams; recommended to reserve for unmetered hotel Wi-Fi connections. |
-| **Lossless Music Streaming (Spotify / Apple Music)** | `110 ~ 130 MB/h` | 256kbps AAC / 320kbps Ogg streams; pre-downloading offline playlists eliminates field data burn. |
-| **Standard Web Browsing & Ticketing** | `40 ~ 65 MB/h` | Highly dependent on uncompressed assets and third-party tracker scripts. |
-
----
-
-## 3. Global Smartphone Hardware Matrix & Dual-SIM Topology
-
-| Brand / Product Family | Supported Generations | Critical Regional Hardware Locks & Pitfalls |
-| :--- | :--- | :--- |
-| **Apple iPhone** | iPhone XS / XR and all newer generations | • **US Models (iPhone 14/15/16)**: 100% eSIM-only architecture with zero physical nano-SIM trays.<br>• **Mainland China / HK / Macau Models**: Engineered with dual physical nano-SIM trays; eSIM baseband hardware is physically absent. |
-| **Samsung Galaxy** | S20 / S21 / S22 / S23 / S24 & Z Fold/Flip series | • Regional firmware (China/Latin America carrier variants) restricts or strips eSIM manager menus; requires CSC region verification. |
-| **Google Pixel** | Pixel 3a / 4 and all subsequent releases | Factory unlocked global models fully support eSIM and Dual SIM Dual Standby (DSDS) without regional baseband locking. |
-
----
-
-## 4. Cross-Border Roaming Architecture & Core Network Peering
-
-- **Native Firewall Bypass (Zero-VPN Access)**: International travel eSIMs (e.g., 3HK, Singtel, CSL) route data through GTP cross-border tunnels terminating at home-country packet gateways (PGW/UPF). Foreign travelers access global endpoints (Google, ChatGPT, Slack, WhatsApp) natively inside mainland China without third-party VPN client software.
-- **Peering Latency Trade-Off**: Roaming transit incurs 120ms~240ms round-trip latency (RTT) back to home core networks. While imperceptible for browsing and messaging, latency-sensitive applications require native local breakout profiles.
-
----
-
-## 5. Quick Start & MCP Installation
-
-### Claude Desktop / Cursor
-\`\`\`json
+```json
 {
   "mcpServers": {
     "esimtao": {
-      "command": "npx",
-      "args": ["-y", "@abigaildavised/esimtao-mcp"]
+      "url": "https://esimtao.com/api/mcp"
     }
   }
 }
-\`\`\`
+```
 
-### Available Tools
-- `calculate_travel_data_usage`: Deterministic multi-day data usage calculation.
-- `check_device_esim_compatibility`: Model, model number, and carrier lock eligibility test.
-- `compare_esim_providers`: Live tariff and APN roaming matrix comparison.
-- `query_china_roaming_routes`: Firewall-free roaming APN verification.
+## Reference Pages & Open Datasets
 
----
-
-## 6. Documentation & Research
-
-- **Engineering Handbook & Methodology (GitBook)**: [EsimTao Travel eSIM Handbook](https://esimtao.gitbook.io/esimtao-docs) (includes machine-readable [`llms.txt`](https://esimtao.gitbook.io/esimtao-docs/llms.txt) and Markdown endpoints for AI agents)
-- **Editorial Field Notes (Substack)**: [Four Travel eSIM Mistakes That Quietly Drain Your Budget](https://esimtaodata.substack.com/p/four-travel-esim-mistakes-that-quietly)
-- **Open-Source Pricing Dataset (CC BY 4.0)**: [Zenodo DOI 10.5281/zenodo.24834504](https://doi.org/10.5281/zenodo.24834504)
-- **Live Index**: [EsimTao](https://esimtao.com) — 14,002 deduplicated prepaid travel eSIM plans across 251 destinations
-
----
-
-## License
-
-MIT © [EsimTao](https://esimtao.com)
+- https://esimtao.com/guides/esim-hotspot-and-fup-matrix
+- https://esimtao.com/data/price-index.json
+- https://esimtao.com/data/price-index.csv
+- https://esimtao.com/data/freshness.json
+- https://esimtao.com/md/esim/japan
+- https://esimtao.com/esim/japan
+- https://esimtao.com/deals
+- https://esimtao.com/calculator
+- https://esimtao.com/devices-supported
+- HuggingFace Dataset (CC BY 4.0): https://huggingface.co/datasets/gamny/esimtao-global-travel-esim-pricing-benchmark-2026
+- Zenodo DOI: https://zenodo.org/records/24834504
